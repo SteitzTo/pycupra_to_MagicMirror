@@ -1,3 +1,5 @@
+THIS REPOSITORY IS DEPRICATED !!
+
 # pycupra_to_MagicMirror
 Display some Information about my Cupra on my Magic Mirror
 
